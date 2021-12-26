@@ -1,5 +1,8 @@
-Welcome to the Prophecy Watchers Magazine Database (pwm-db) wiki!
+## Welcome to the Prophecy Watchers Magazine Database (pwm-db) wiki!
 
-Here is the RoadMap.
+### Roadmap for the Prophecy Watchers Magazine Database (pwm-db) project.
 
+### Current Status
+
+### Documentation
 
