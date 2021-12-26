@@ -5,7 +5,10 @@
 ### History of the Prophecy Watchers Magazine Database (pwm-db) project.
 - First, I am not affiliated with Prophecy Watchers or the Prophecy Watchers Magazine, though I did received permission to create the Prophecy Watchers Magazine Database.
 - I have been blessed that I found Prophecy Watchers a few months prior to the release of the Premier Issue of the Prophecy Watchers Magazine.  I subscribed and now I have a lifetime subscription to the Prophecy Watchers Magazine.  So, I am blessed having all paper issues of the Prophecy Watchers Magazine.
-- I knew the Prophecy Watchers Magazine needed an index, when I was searching for Dr. Ken Johnson's article about the Enoch's seven year calendar.  I searched from the first issue until I found it
+- I knew the Prophecy Watchers Magazine needed an index, when I was searching for Dr. Ken Johnson's article about the Enoch's seven year calendar.  I searched from the first issue until I found it.
+- And, I wanted to share the database so that others may find it useful.
+- And, try to make it cross-platform.
+
 ### Roadmap for the Prophecy Watchers Magazine Database (pwm-db) project.
 - (Done) Create csv formatted text file of the Prophecy Watchers Magazine Database.
 - (Done) Create txt/md formatted text file of the Prophecy Watchers Magazine Database.
@@ -13,7 +16,9 @@
 - Create html formatted text file of the Prophecy Watchers Magazine Database. This format should be the most platform friendly.
 
 ### Current Status
-- A csv formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
+1. A csv formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
+2. The txt/md formatted text files have been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
+
 ### Usage
 * Using the csv formatted text file:
    1. Open the latest **pwm-db.csv** file, located within the **Data\csv** directory of this project, with a spreadsheet program (i.e. LibreOffice Calc, MS Office Excel, ...).
