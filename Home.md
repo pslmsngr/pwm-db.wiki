@@ -13,7 +13,7 @@
 - (Done) Create csv formatted text file of the Prophecy Watchers Magazine Database.
 - (Done) Create txt/md formatted text file of the Prophecy Watchers Magazine Database.
 - (Done) Create json formatted text file of the Prophecy Watchers Magazine Database.
-- Create html formatted text file of the Prophecy Watchers Magazine Database. This format should be the most platform friendly.
+- (Done) Create html formatted text file of the Prophecy Watchers Magazine Database. This format should be the most platform friendly.
 - Create SQLite db of the Prophecy Watchers Magazine Database.
 - Build a C++/CLI WinForm tool to search by author or title.
 - Build a C++ wxWidget tool to search by author or title.
