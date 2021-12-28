@@ -21,6 +21,7 @@
 ### Current Status
 1. A csv formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
 2. The txt/md formatted text files have been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
+3. The json formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
 
 ### Usage
 * Using the csv formatted text file:
