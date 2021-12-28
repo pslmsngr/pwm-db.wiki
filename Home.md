@@ -23,6 +23,10 @@
 2. The txt/md formatted text files have been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
 3. The json formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
 
+### Searching by author
+* Articles/titles written by the same author, but show different names/titles within the issue, will have a name written in parenthesis.  The name within the parenthesis will commonly have the shortest name that I have found (i.e. **Ken Johnson**).  This will allow one search for all titles by an author using the name within the parenthesis.
+* The best method to search for an author is by last name only first; no first name, nickname, or titles.
+
 ### Usage
 * Using the csv formatted text file:
    1. Open the latest **pwm-db.csv** file, located within the **Data\csv** directory of this project, with a spreadsheet program (i.e. LibreOffice Calc, MS Office Excel, ...).
