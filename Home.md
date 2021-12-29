@@ -38,4 +38,4 @@
    2.  With you editor program search for the author/article you wanted to find.
 * Using the html formatted text file:
    1.  Open the latest **pwm-db.html** file, located within the **Data/html** directory of this project, with a web browser program (i.e. Opera, Firefox, ...).
-
+   2.  With your web browser search for the author/article you wanted to find.
