@@ -13,7 +13,7 @@
 - (Done) Create json formatted text file of the Prophecy Watchers Magazine Database.
 - (Done) Create html formatted text file of the Prophecy Watchers Magazine Database. This format should be the most platform friendly.
 - Build a C++/CLI WinForm tool to search by author or title.
-- Build a C++ wxWidget tool to search by author or title.
+- Build a C++ Nana tool to search by author or title.
 
 ### Current Status
 1. The json formatted text file has been created of the Prophecy Watchers Magazine Database from the Premier to current issue.
